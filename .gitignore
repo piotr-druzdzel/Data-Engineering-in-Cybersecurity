@@ -1,0 +1,17 @@
+# Everything the pipeline writes under data/ is local; only the synthetic samples are versioned.
+/data/*
+!/data/samples/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration
+.env
+.DS_Store

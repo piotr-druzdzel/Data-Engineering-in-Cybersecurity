@@ -1,0 +1,12 @@
+{
+  "meta": {"exported_by": "intel-platform", "export_id": "demo-0001", "page": 1},
+  "data": {
+    "indicators": [
+      {"value": "203.0.113.77", "type": "ipv4", "category": "malware", "first_seen": "2026-12-10", "tags": ["botnet", "c2"], "internal_ticket": "INC-1001"},
+      {"value": "update-service.example.org", "type": "domain", "category": "malware", "first_seen": "2026-12-11", "tags": ["dropper"], "internal_ticket": "INC-1002"},
+      {"value": "ads.banner-network.example", "type": "domain", "category": "ads_and_trackers", "first_seen": "2026-12-12", "tags": ["ads"], "internal_ticket": null},
+      {"value": "2001:db8::bad:c0de", "type": "ipv6", "category": "malware", "first_seen": "2026-12-13", "tags": ["scanner"], "internal_ticket": "INC-1004"},
+      {"type": "domain", "category": "malware", "first_seen": "2026-12-14", "tags": [], "internal_ticket": "INC-1005"}
+    ]
+  }
+}

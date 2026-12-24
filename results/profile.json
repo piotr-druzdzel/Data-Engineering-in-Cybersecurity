@@ -1,0 +1,449 @@
+{
+  "generated_at": "2026-12-24T22:41:42+00:00",
+  "sources": [
+    {
+      "name": "stevenblack",
+      "category": "ads_and_trackers",
+      "categories": [
+        "ads_and_trackers"
+      ],
+      "format": "hosts",
+      "origin": "url",
+      "location": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "snapshot": "20261224T224140Z",
+      "sha256": "28f17709a4aaa2de035dc7f8e33d7bb504c32364ef599ce0d1d2c87174571c1a",
+      "bytes": 2768677,
+      "lines": 98808,
+      "blank": 2542,
+      "comments": 4278,
+      "entries": 91988,
+      "unparsed": 0,
+      "statuses": {
+        "valid": 91944,
+        "flagged": 30,
+        "ignored": 14,
+        "rejected": 0
+      },
+      "reasons": {
+        "local_name": 13,
+        "placeholder_ip": 1,
+        "punycode": 29,
+        "underscore": 1
+      },
+      "blocking_indicators": 91974,
+      "domains": 91974,
+      "ips": 0,
+      "subdomain_rules": 0,
+      "allow_rules": 0,
+      "duplicates": 0,
+      "declared_update": "2026-12-18T03:38:43Z",
+      "feed_age_days": 6.8,
+      "max_source_age_days": 30.0,
+      "dormant": false,
+      "health": "ok"
+    },
+    {
+      "name": "urlhaus_filter",
+      "category": "malware",
+      "categories": [
+        "malware"
+      ],
+      "format": "adblock",
+      "origin": "url",
+      "location": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh.txt",
+      "snapshot": "20261224T224140Z",
+      "sha256": "b5b004668bc1a9e61ee5731c5a5ecf892304b7fcd425e6438627f02b8b72c8ed",
+      "bytes": 393476,
+      "lines": 21460,
+      "blank": 0,
+      "comments": 6,
+      "entries": 21454,
+      "unparsed": 0,
+      "statuses": {
+        "valid": 21436,
+        "flagged": 18,
+        "ignored": 0,
+        "rejected": 0
+      },
+      "reasons": {
+        "non_global_ip": 15,
+        "punycode": 3
+      },
+      "blocking_indicators": 21454,
+      "domains": 2933,
+      "ips": 18521,
+      "subdomain_rules": 21454,
+      "allow_rules": 0,
+      "duplicates": 0,
+      "declared_update": "2026-12-24T12:09:29Z",
+      "feed_age_days": 0.4,
+      "max_source_age_days": 2.0,
+      "dormant": false,
+      "health": "ok"
+    },
+    {
+      "name": "onehosts_lite",
+      "category": "ads_and_trackers",
+      "categories": [
+        "ads_and_trackers"
+      ],
+      "format": "adblock",
+      "origin": "url",
+      "location": "https://badmojr.github.io/1Hosts/Lite/adblock.txt",
+      "snapshot": "20261224T224141Z",
+      "sha256": "f2d89a0f4b60d420a852419352473c2d3bde02b4a9772dd2cc7eb448200bd070",
+      "bytes": 2347853,
+      "lines": 102275,
+      "blank": 1,
+      "comments": 15,
+      "entries": 102259,
+      "unparsed": 0,
+      "statuses": {
+        "valid": 102223,
+        "flagged": 36,
+        "ignored": 0,
+        "rejected": 0
+      },
+      "reasons": {
+        "punycode": 18,
+        "underscore": 18
+      },
+      "blocking_indicators": 102259,
+      "domains": 102259,
+      "ips": 0,
+      "subdomain_rules": 102259,
+      "allow_rules": 0,
+      "duplicates": 0,
+      "declared_update": "2026-09-03T12:23:55.742000Z",
+      "feed_age_days": 112.4,
+      "max_source_age_days": 30.0,
+      "dormant": true,
+      "health": "warn"
+    },
+    {
+      "name": "ad_wars",
+      "category": "ads_and_trackers",
+      "categories": [
+        "ads_and_trackers"
+      ],
+      "format": "hosts",
+      "origin": "url",
+      "location": "https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts",
+      "snapshot": "20261224T224142Z",
+      "sha256": "061f79539890ca296f6492a0687b4b6eca780544da9b437756e881291214788e",
+      "bytes": 49407,
+      "lines": 1738,
+      "blank": 8,
+      "comments": 21,
+      "entries": 1709,
+      "unparsed": 0,
+      "statuses": {
+        "valid": 1705,
+        "flagged": 2,
+        "ignored": 2,
+        "rejected": 0
+      },
+      "reasons": {
+        "local_name": 2,
+        "punycode": 2
+      },
+      "blocking_indicators": 1645,
+      "domains": 1645,
+      "ips": 0,
+      "subdomain_rules": 0,
+      "allow_rules": 0,
+      "duplicates": 62,
+      "declared_update": null,
+      "feed_age_days": null,
+      "max_source_age_days": 30.0,
+      "dormant": false,
+      "health": "ok"
+    },
+    {
+      "name": "partner_csv",
+      "category": "malware",
+      "categories": [
+        "ads_and_trackers",
+        "malware"
+      ],
+      "format": "csv",
+      "origin": "file",
+      "location": "partner_indicators.csv",
+      "snapshot": "20261224T224142Z",
+      "sha256": "35a337781a4c446175c336a1eae039d8849d3adfc920998f18fdccb62fadc5f9",
+      "bytes": 696,
+      "lines": 7,
+      "blank": 0,
+      "comments": 0,
+      "entries": 6,
+      "unparsed": 1,
+      "statuses": {
+        "valid": 3,
+        "flagged": 2,
+        "ignored": 0,
+        "rejected": 2
+      },
+      "reasons": {
+        "malformed_domain": 1,
+        "missing_indicator": 1,
+        "non_global_ip": 1,
+        "punycode": 1
+      },
+      "blocking_indicators": 5,
+      "domains": 4,
+      "ips": 1,
+      "subdomain_rules": 0,
+      "allow_rules": 0,
+      "duplicates": 0,
+      "declared_update": null,
+      "feed_age_days": null,
+      "max_source_age_days": 30.0,
+      "dormant": false,
+      "health": "ok"
+    },
+    {
+      "name": "intel_json",
+      "category": "malware",
+      "categories": [
+        "ads_and_trackers",
+        "malware"
+      ],
+      "format": "json",
+      "origin": "file",
+      "location": "intel_export.json",
+      "snapshot": "20261224T224142Z",
+      "sha256": "1b18fdd73407db0bbf5e852676f481453ec07672930276e95ec1310330f48f45",
+      "bytes": 897,
+      "lines": 5,
+      "blank": 0,
+      "comments": 0,
+      "entries": 4,
+      "unparsed": 1,
+      "statuses": {
+        "valid": 2,
+        "flagged": 2,
+        "ignored": 0,
+        "rejected": 1
+      },
+      "reasons": {
+        "missing_indicator": 1,
+        "non_global_ip": 2
+      },
+      "blocking_indicators": 4,
+      "domains": 2,
+      "ips": 2,
+      "subdomain_rules": 0,
+      "allow_rules": 0,
+      "duplicates": 0,
+      "declared_update": null,
+      "feed_age_days": null,
+      "max_source_age_days": 30.0,
+      "dormant": false,
+      "health": "ok"
+    }
+  ],
+  "overlap": {
+    "sources": [
+      "stevenblack",
+      "urlhaus_filter",
+      "onehosts_lite",
+      "ad_wars"
+    ],
+    "totals": [
+      91974,
+      21454,
+      102259,
+      1645
+    ],
+    "exact": [
+      [
+        91974,
+        5,
+        7631,
+        409
+      ],
+      [
+        5,
+        21454,
+        4,
+        0
+      ],
+      [
+        7631,
+        4,
+        102259,
+        329
+      ],
+      [
+        409,
+        0,
+        329,
+        1645
+      ]
+    ],
+    "effective": [
+      [
+        91974,
+        11,
+        20428,
+        409
+      ],
+      [
+        5,
+        21454,
+        13,
+        0
+      ],
+      [
+        7631,
+        5,
+        102259,
+        329
+      ],
+      [
+        409,
+        0,
+        1106,
+        1645
+      ]
+    ]
+  },
+  "blocklist": {
+    "indicators": 209057,
+    "domains": 190533,
+    "ips": 18524,
+    "multi_category": 8,
+    "multi_source": 8190,
+    "covers_subdomains": 123709,
+    "flagged": 89,
+    "by_category": {
+      "ads_and_trackers": 187604,
+      "malware": 21461
+    },
+    "by_source_count": {
+      "1": 200867,
+      "2": 8096,
+      "3": 94
+    }
+  },
+  "redundancy": {
+    "indicators": 13368,
+    "covered_by_another_source": 13343,
+    "by_source": {
+      "stevenblack": 12803,
+      "ad_wars": 777,
+      "urlhaus_filter": 34,
+      "onehosts_lite": 1
+    },
+    "top_parents": [
+      [
+        "2o7.net",
+        1725
+      ],
+      [
+        "intellitxt.com",
+        751
+      ],
+      [
+        "ero-advertising.com",
+        392
+      ],
+      [
+        "hitbox.com",
+        290
+      ],
+      [
+        "casalemedia.com",
+        153
+      ],
+      [
+        "doubleclick.net",
+        122
+      ],
+      [
+        "criteo.com",
+        110
+      ],
+      [
+        "xiti.com",
+        97
+      ],
+      [
+        "ddns.name",
+        91
+      ],
+      [
+        "smartadserver.com",
+        90
+      ]
+    ]
+  },
+  "health": [
+    {
+      "source": "stevenblack",
+      "last_check": "2026-12-24T22:41:40.116618Z",
+      "last_check_status": "created",
+      "last_success": "2026-12-24T22:41:40.116618Z",
+      "copy_age_hours": 0.0,
+      "declared_update": "2026-12-18T03:38:43Z",
+      "feed_age_days": 6.8,
+      "entries": 91974,
+      "status": "ok"
+    },
+    {
+      "source": "urlhaus_filter",
+      "last_check": "2026-12-24T22:41:40.929071Z",
+      "last_check_status": "created",
+      "last_success": "2026-12-24T22:41:40.929071Z",
+      "copy_age_hours": 0.0,
+      "declared_update": "2026-12-24T12:09:29Z",
+      "feed_age_days": 0.4,
+      "entries": 21454,
+      "status": "ok"
+    },
+    {
+      "source": "onehosts_lite",
+      "last_check": "2026-12-24T22:41:41.797596Z",
+      "last_check_status": "created",
+      "last_success": "2026-12-24T22:41:41.797596Z",
+      "copy_age_hours": 0.0,
+      "declared_update": "2026-09-03T12:23:55.742000Z",
+      "feed_age_days": 112.4,
+      "entries": 102259,
+      "status": "warn"
+    },
+    {
+      "source": "ad_wars",
+      "last_check": "2026-12-24T22:41:42.522500Z",
+      "last_check_status": "created",
+      "last_success": "2026-12-24T22:41:42.522500Z",
+      "copy_age_hours": 0.0,
+      "declared_update": null,
+      "feed_age_days": null,
+      "entries": 1707,
+      "status": "ok"
+    },
+    {
+      "source": "partner_csv",
+      "last_check": "2026-12-24T22:41:42.588241Z",
+      "last_check_status": "created",
+      "last_success": "2026-12-24T22:41:42.588241Z",
+      "copy_age_hours": 0.0,
+      "declared_update": null,
+      "feed_age_days": null,
+      "entries": 5,
+      "status": "ok"
+    },
+    {
+      "source": "intel_json",
+      "last_check": "2026-12-24T22:41:42.589244Z",
+      "last_check_status": "created",
+      "last_success": "2026-12-24T22:41:42.589244Z",
+      "copy_age_hours": 0.0,
+      "declared_update": null,
+      "feed_age_days": null,
+      "entries": 4,
+      "status": "ok"
+    }
+  ]
+}

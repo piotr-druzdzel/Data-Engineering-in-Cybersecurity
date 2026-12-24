@@ -1,0 +1,79 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# The jobs only read the repository.
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13", "3.14"]
+    steps:
+      # Third-party actions are pinned to a commit: a tag can be moved, a commit cannot.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: ${{ matrix.python-version }}
+          enable-cache: true
+
+      - name: Install exactly what the lockfile says
+        run: uv sync --locked
+
+      - name: Lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      - name: Type-check
+        run: uv run mypy
+
+      # Includes the whole pipeline run offline through the command line on fixture feeds
+      # in every supported format.
+      - name: Test
+        run: uv run pytest --cov
+
+      - name: The README shows the numbers of results/
+        run: uv run threatfeeds report --check
+
+      - name: The figures can be redrawn from results/
+        run: uv run threatfeeds figures --out "$RUNNER_TEMP/figures"
+
+  # The optional Airflow DAG. Airflow is not a dependency of the project, so its version is
+  # pinned here, and raising it is a deliberate change: Airflow has moved import paths between
+  # minor versions more than once. This job is what notices when the DAG stops loading.
+  airflow-dag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.13"
+          enable-cache: true
+
+      - name: Load the DAG in a throwaway environment
+        env:
+          AIRFLOW_HOME: ${{ runner.temp }}/airflow
+        run: >
+          uv run --isolated --no-project
+          --with "apache-airflow==3.4.1" --with pytest --with-editable .
+          pytest tests/test_airflow_dag.py

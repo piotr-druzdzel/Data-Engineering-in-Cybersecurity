@@ -1,0 +1,12 @@
+# Title: a tiny hosts feed for tests
+# Date: 18 December 2026 03:38:43 (UTC)
+
+127.0.0.1 localhost
+::1 localhost ip6-localhost
+0.0.0.0 0.0.0.0
+0.0.0.0 ads.example.com
+0.0.0.0 tracker.example.net   # inline comment
+0.0.0.0 one.example.org two.example.org
+0.0.0.0 xn--bcher-kva.example
+0.0.0.0 ads.example.com
+this line is not a hosts line

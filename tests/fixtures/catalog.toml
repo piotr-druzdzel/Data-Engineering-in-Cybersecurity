@@ -1,0 +1,39 @@
+[defaults]
+freshness_hours = 24
+max_source_age_days = 30
+
+[[source]]
+name = "hosts_feed"
+category = "ads_and_trackers"
+format = "hosts"
+path = "hosts.txt"
+
+[[source]]
+name = "adblock_feed"
+category = "ads_and_trackers"
+format = "adblock"
+path = "adblock.txt"
+
+[[source]]
+name = "partner"
+category = "malware"
+format = "csv"
+path = "partner.csv"
+category_field = "category"
+keep_fields = ["first_seen", "confidence"]
+
+[[source]]
+name = "intel"
+category = "malware"
+format = "json"
+path = "intel.json"
+records_path = "data.indicators"
+indicator_field = "value"
+category_field = "category"
+keep_fields = ["tags"]
+
+[[source]]
+name = "domain_list"
+category = "malware"
+format = "domains"
+path = "domains.txt"

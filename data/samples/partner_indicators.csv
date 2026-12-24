@@ -1,0 +1,8 @@
+indicator,category,first_seen,confidence,reporter,notes
+hxxps://login-verify.example/account/update,malware,2026-12-01,0.92,analyst-17,credential phishing page (defanged URL)
+198.51.100.23,malware,2026-12-02,0.88,analyst-04,command-and-control address (documentation range)
+dropper-cdn[.]example.net,malware,2026-12-03,0.81,analyst-17,payload host (defanged)
+tracker.metrics-pixel.example,ads_and_trackers,2026-12-04,0.55,analyst-09,tracking pixel
+BÜCHER-ANGEBOT.example,malware,2026-12-05,0.67,analyst-04,internationalised name in Unicode
+,malware,2026-12-06,0.40,analyst-09,row with the indicator missing
+not a domain!,malware,2026-12-06,0.10,analyst-09,free text where an indicator should be

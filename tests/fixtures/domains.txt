@@ -1,0 +1,3 @@
+# a plain list of domains, one per line
+phish.example.org
+login-update.example.net  # trailing comment

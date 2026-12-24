@@ -1,0 +1,87 @@
+[project]
+name = "threatfeeds"
+version = "1.0.0"
+description = "A pipeline that collects harmful-domain blocklists in several formats, normalises them into one queryable model and watches the feeds for breakage and staleness."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Piotr Drużdżel" }]
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=2.0.1",
+    "httpx>=0.29.0",
+    "matplotlib>=3.11.2",
+    "pyarrow>=27.0.0",
+    "typer>=0.29.5",
+]
+
+[project.scripts]
+threatfeeds = "threatfeeds.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.11.17,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pyarrow-stubs>=26.0.1.20261224",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W", # pycodestyle
+    "F",      # pyflakes: unused imports, undefined names
+    "I",      # import sorting
+    "B",      # bugbear: likely bugs
+    "UP",     # modern syntax for the target Python
+    "SIM",    # simplifications
+    "C4",     # comprehensions
+    "PTH",    # pathlib instead of os.path
+    "DTZ",    # naive datetimes
+    "S",      # security (bandit)
+    "BLE",    # blind `except:`
+    "T20",    # stray print()
+    "RUF",    # ruff-specific
+]
+
+ignore = [
+    "E501", # the formatter wraps what it can; long SQL and messages stay readable as they are
+]
+# The en dash is deliberate typography in tables ("–" for "no value"), not a typo for a hyphen.
+allowed-confusables = ["–"]
+
+[tool.ruff.lint.per-file-ignores]
+# Tests are made of asserts; expected output is clearer on one long line.
+"tests/**" = ["S101", "S104", "S105", "E501"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
+warn_unreachable = true
+mypy_path = "tests"
+
+# Airflow is optional and not installed here: its DAG test is skipped without it.
+[[tool.mypy.overrides]]
+module = ["airflow.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers --strict-config"
+filterwarnings = ["error"]
+
+[tool.coverage.run]
+source = ["threatfeeds"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

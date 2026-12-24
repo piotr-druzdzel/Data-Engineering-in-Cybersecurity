@@ -1,0 +1,5 @@
+{"data": {"indicators": [
+  {"value": "203.0.113.7", "category": "malware", "tags": ["c2"], "noise": 1},
+  {"value": "evil.example", "tags": []},
+  {"category": "malware"}
+]}}

@@ -1,0 +1,11 @@
+! Title: a tiny adblock feed for tests
+! Last modified: 2024-05-12T06:39:45.794Z
+[Adblock Plus 2.0]
+||example.com^
+||doubleclick.example^$important
+@@||safe.example.com^
+||malware.example/path/payload.exe
+/banner[0-9]+\.example/
+example.org##.ad-banner
+0.0.0.0 hosts-style.example
+plain-domain.example
