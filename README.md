@@ -115,7 +115,7 @@ Normalisation is the same for every format: lower case, no trailing dot, defangi
 
 The four public feeds are the ones in [`config/sources.toml`](config/sources.toml); the pipeline downloads them, and this repository commits only counts and checksums, not the lists. 1Hosts Lite is read from the project's own GitHub Pages copy: a GitLab Pages copy that is still served stopped changing in May 2024. Until September 2026 the project published a new version almost every day, according to its git history. The two structured sources are small synthetic files in [`data/samples/`](data/samples/) that stand in for a partner's CSV export and a threat-intelligence platform's JSON. They use reserved documentation addresses and example names (`.example`, `example.org`, `example.net`), and include the awkward cases on purpose: a defanged URL, a Unicode name, a missing indicator, free text where a domain should be, and columns that are dropped.
 
-ad-wars carries no date in the file. Its [repository](https://github.com/jdlingyu/ad-wars/commits/master) had last changed in November 2023 when this snapshot was taken.
+ad-wars carries no date in the file. In its [repository](https://github.com/jdlingyu/ad-wars/commits/master/hosts), the hosts file had last changed in November 2023 when this snapshot was taken.
 
 How much each feed overlaps with the others, name for name and rule for rule (pairs with no overlap are left out):
 
